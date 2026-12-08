@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mala | Artigos de Viagem em Porto Alegre desde 1987</title>
+    <meta name="description" content="Malas, mochilas e artigos de viagem com a qualidade Super Mala. Tradição em Porto Alegre desde 1987. Confira nossas ofertas e garanta a sua.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Fontes e Ícones -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Skip Link para Acessibilidade -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+        <div class="top-bar">
+            <div class="container top-bar-content">
+                <span><i class="fas fa-truck-fast"></i> Frete grátis acima de R$ 299 para todo o RS</span>
+                <span><i class="fas fa-phone"></i> (51) 3226-XXXX</span>
+            </div>
+        </div>
+        <div class="container header-main">
+            <div class="logo">
+                <h1><i class="fas fa-suitcase-rolling"></i> Super Mala</h1>
+                <p class="tagline">Desde 1987 equipando sua viagem</p>
+            </div>
+            
+            <nav class="main-nav" aria-label="Navegação Principal">
+                <ul>
+                    <li><a href="#home" class="active">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                    <li><a href="#privacidade">Privacidade</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Buscar"><i class="fas fa-search"></i></button>
+                <button class="icon-btn cart-btn" id="cart-btn" aria-label="Abrir Carrinho">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">A sua próxima aventura começa com a <span class="highlight">mala certa</span>.</h2>
+                    <p>Há 39 anos no coração de Porto Alegre, oferecendo durabilidade, estilo e o melhor atendimento para quem não para de explorar.</p>
+                    <a href="#produtos" class="btn btn-primary">Ver Coleção <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-plane-departure giant-icon"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Barra de Ícones de Confiança -->
+        <section class="trust-bar">
+            <div class="container trust-grid">
+                <div class="trust-item">
+                    <i class="fas fa-shield-halved"></i>
+                    <div><strong>Garantia Super Mala</strong><span>Produtos com garantia estendida</span></div>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-credit-card"></i>
+                    <div><strong>Parcele em até 10x</strong><span>Sem juros no cartão</span></div>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-store"></i>
+                    <div><strong>Loja Física no Centro</strong><span>Pça. Otávio Rocha, 95 - POA</span></div>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-headset"></i>
+                    <div><strong>Atendimento Especializado</strong><span>Consulte nossos especialistas</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grade de Produtos -->
+        <section class="products-section container" id="produtos">
+            <div class="section-header">
+                <h2>Destaques da Loja</h2>
+                <p>Selecionamos os itens mais procurados para a sua viagem.</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Produto 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-suitcase"></i>
+                        <span class="badge">Mais Vendido</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mala de Bordo Executiva</h3>
+                        <p class="product-desc">Material ABS rígido, rodas 360° e trava TSA.</p>
+                        <div class="product-price">R$ 499,00 <span class="old-price">R$ 649,00</span></div>
+                        <button class="btn btn-add-to-cart" data-id="1" data-name="Mala de Bordo Executiva" data-price="499.00">
+                            <i class="fas fa-cart-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Produto 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-backpack"></i>
+                        <span class="badge new">Novo</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mochila Antifurto Urban</h3>
+                        <p class="product-desc">Compartimento para notebook 15,6" e porta USB.</p>
+                        <div class="product-price">R$ 289,00</div>
+                        <button class="btn btn-add-to-cart" data-id="2" data-name="Mochila Antifurto Urban" data-price="289.00">
+                            <i class="fas fa-cart-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Produto 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-duffle-bag"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bolsa Weekend Couro</h3>
+                        <p class="product-desc">Couro legítimo, ideal para viagens curtas.</p>
+                        <div class="product-price">R$ 359,00</div>
+                        <button class="btn btn-add-to-cart" data-id="3" data-name="Bolsa Weekend Couro" data-price="359.00">
+                            <i class="fas fa-cart-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Produto 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-suitcase-rolling"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Kit 3 Malas Expandíveis</h3>
+                        <p class="product-desc">Conjunto completo (P, M, G) com expansor.</p>
+                        <div class="product-price">R$ 899,00 <span class="old-price">R$ 1.199,00</span></div>
+                        <button class="btn btn-add-to-cart" data-id="4" data-name="Kit 3 Malas Expandíveis" data-price="899.00">
+                            <i class="fas fa-cart-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sobre Nós / Informações Legais -->
+        <section class="about-section" id="sobre">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <h2>Tradição que atravessa gerações</h2>
+                    <p>A <strong>Artefatos de Couro Super Mala LTDA</strong> nasceu em 13 de janeiro de 1987, no coração de Porto Alegre. De lá para cá, nos tornamos referência em artigos de viagem, sempre unindo o couro tradicional à praticidade dos materiais modernos.</p>
+                    <p>Localizada na Praça Otávio Rocha, nossa loja física é um ponto de encontro para viajantes que buscam qualidade e um atendimento que só quem tem história pode oferecer.</p>
+                    <div class="company-details">
+                        <p><strong>Razão Social:</strong> Artefatos de Couro Super Mala LTDA</p>
+                        <p><strong>CNPJ:</strong> 91.422.220/0001-69</p>
+                        <p><strong>Endereço:</strong> Praça Otávio Rocha, 95/97 - Térreo, Centro, Porto Alegre/RS - CEP 90020-140</p>
+                        <p><strong>Abertura:</strong> 13/01/1987</p>
+                    </div>
+                </div>
+                <div class="about-map">
+                    <i class="fas fa-map-location-dot"></i>
+                    <span>Venha nos visitar no Centro Histórico.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq-section container" id="faq">
+            <h2>Perguntas Frequentes</h2>
+            <details class="faq-item">
+                <summary>Qual o prazo de entrega?</summary>
+                <p>Para Porto Alegre, a entrega é feita em até 2 dias úteis. Para outras regiões do RS, o prazo médio é de 3 a 5 dias úteis. Enviamos para todo o Brasil via transportadora parceira.</p>
+            </details>
+            <details class="faq-item">
+                <summary>As malas têm garantia?</summary>
+                <p>Sim. Todas as malas e mochilas Super Mala possuem garantia de 1 ano contra defeitos de fabricação. A nota fiscal é essencial para o acionamento.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Posso trocar ou devolver um produto?</summary>
+                <p>Conforme o Código de Defesa do Consumidor, você tem até 7 dias corridos após o recebimento para desistir da compra. Para trocas de tamanho ou cor, entre em contato em até 30 dias.</p>
+            </details>
+        </section>
+
+        <!-- Política de Privacidade (Otimizada para Google Ads) -->
+        <section class="privacy-section" id="privacidade">
+            <div class="container">
+                <h2>Política de Privacidade e Proteção de Dados</h2>
+                <p class="last-update">Última atualização: 08 de Dezembro de 2026</p>
+
+                <div class="privacy-content">
+                    <h3>1. Quem Somos e Controlador de Dados</h3>
+                    <p>A presente Política de Privacidade é aplicável ao site da <strong>Artefatos de Couro Super Mala LTDA</strong>, inscrita no CNPJ sob o nº <strong>91.422.220/0001-69</strong>, com sede na Praça Otávio Rocha, 95/97, Térreo, Centro, Porto Alegre/RS, CEP 90020-140. Para fins da Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018), a Super Mala atua como Controladora dos dados pessoais coletados neste site.</p>
+
+                    <h3>2. Dados Coletados e Finalidades</h3>
+                    <p>Coletamos apenas os dados necessários para proporcionar uma experiência de compra segura e personalizada:</p>
+                    <ul>
+                        <li><strong>Dados de Identificação e Contato:</strong> Nome, CPF, e-mail, telefone e endereço de entrega. Finalidade: Processar pedidos, emitir nota fiscal, realizar entregas e prestar suporte (Base Legal: Execução de Contrato).</li>
+                        <li><strong>Dados de Navegação (Cookies):</strong> Endereço IP, páginas visitadas, tempo de permanência, tipo de dispositivo e navegador. Finalidade: Analisar o tráfego do site, melhorar a usabilidade e personalizar anúncios (Base Legal: Consentimento / Legítimo Interesse).</li>
+                    </ul>
+
+                    <h3>3. Uso de Cookies e Tecnologias de Remarketing (Google Ads)</h3>
+                    <p>Utilizamos cookies e identificadores de dispositivo para exibir anúncios relevantes em sites parceiros do Google. Esta prática é conhecida como <strong>remarketing</strong>.</p>
+                    <ul>
+                        <li><strong>Como funciona:</strong> Terceiros, incluindo o Google, usam cookies para veicular anúncios com base em visitas anteriores do usuário ao nosso site.</li>
+                        <li><strong>Opt-out (Como desativar):</strong> Você pode desativar a publicidade personalizada acessando as <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de Anúncios do Google</a> ou o site da <a href="https://www.networkadvertising.org" target="_blank" rel="noopener">Network Advertising Initiative (NAI)</a>. Você também pode gerenciar cookies diretamente nas configurações do seu navegador.</li>
+                    </ul>
+
+                    <h3>4. Compartilhamento de Dados</h3>
+                    <p>Seus dados podem ser compartilhados com:</p>
+                    <ul>
+                        <li><strong>Plataformas de Pagamento:</strong> Para processar transações com segurança (não armazenamos dados completos de cartão).</li>
+                        <li><strong>Transportadoras:</strong> Estritamente para a entrega dos produtos adquiridos.</li>
+                        <li><strong>Ferramentas de Análise e Publicidade:</strong> Google Analytics e Google Ads, para medição de desempenho e remarketing, conforme descrito acima.</li>
+                    </ul>
+
+                    <h3>5. Direitos do Titular</h3>
+                    <p>Você tem o direito de solicitar, a qualquer momento e gratuitamente:</p>
+                    <ul>
+                        <li>Confirmação da existência de tratamento de dados;</li>
+                        <li>Acesso, correção de dados incompletos ou desatualizados;</li>
+                        <li>Anonimização, bloqueio ou eliminação de dados desnecessários;</li>
+                        <li>Revogação do consentimento (para cookies e marketing).</li>
+                    </ul>
+                    <p>Para exercer seus direitos, entre em contato pelo e-mail: <strong>privacidade@supermala.com.br</strong> (este e-mail é fictício para fins de exemplo; substitua pelo seu e-mail real de contato). Responderemos em até 15 dias úteis.</p>
+
+                    <h3>6. Segurança e Retenção</h3>
+                    <p>Adotamos medidas técnicas e administrativas para proteger seus dados contra acessos não autorizados. Os dados de navegação (cookies) são retidos por um período máximo de 2 anos. Dados de compra são mantidos pelo prazo legal exigido pela legislação fiscal brasileira.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>Super Mala</h4>
+                <p>Tradição em artigos de viagem desde 1987.</p>
+                <p><i class="fas fa-map-pin"></i> Praça Otávio Rocha, 95/97 - Centro<br>Porto Alegre/RS</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#privacidade">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Atendimento</h4>
+                <p><i class="fas fa-envelope"></i> contato@supermala.com.br</p>
+                <p><i class="fas fa-phone"></i> (51) 3226-XXXX</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Artefatos de Couro Super Mala LTDA. Todos os direitos reservados. CNPJ: 91.422.220/0001-69.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal do Carrinho (Oculto por padrão) -->
+    <div id="cart-modal" class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h3 id="cart-title">Seu Carrinho</h3>
+                <button id="close-cart" class="close-btn" aria-label="Fechar carrinho">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <!-- Itens inseridos via JS -->
+                <p class="empty-cart-msg">Seu carrinho está vazio.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">Total: <span id="cart-total-price">R$ 0,00</span></div>
+                <button class="btn btn-primary btn-block" id="checkout-btn">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
